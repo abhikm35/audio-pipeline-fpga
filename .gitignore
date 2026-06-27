@@ -1,0 +1,43 @@
+# Vivado generated folders
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+
+# Vivado generated files
+*.jou
+*.log
+*.rpt
+*.str
+*.wdb
+*.pb
+*.dmp
+
+# Vivado output products
+*.bit
+*.bin
+*.ltx
+*.dcp
+*.mmi
+*.mcs
+*.prm
+*.xml
+*.html
+*.csv
+
+# Simulation generated files
+xsim.dir/
+*.vcd
+*.fst
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor/system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
